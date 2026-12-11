@@ -31,7 +31,7 @@ body {
     font-family: "Newsreader", Georgia, serif;
     font-size: 1.15rem;
     line-height: 1.65;
-    background: var(--bg);
+    background-color: #41b3a3;
     color: var(--text);
     transition: background .3s, color .3s;
 }
